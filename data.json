@@ -1,1129 +1,6 @@
 {
-  "fetched_at": "2027-01-01T23:58:07Z",
+  "fetched_at": "2027-01-02T05:42:22Z",
   "dates": {
-    "on Jan 1, 2027": {
-      "Atlanta": {
-        "series_ticker": "KXHIGHTATL",
-        "markets": [
-          {
-            "ticker": "KXHIGHTATL-27JAN01-T61",
-            "title": "Will the maximum temperature be >61° on Jan 1, 2027?",
-            "bracket": "Will the maximum temperature be >61° on Jan 1, 2027?",
-            "yes_ask": 0.01,
-            "no_ask": 1.0,
-            "close_time": "2027-01-02T04:59:00Z",
-            "lowest_no_ask": false
-          },
-          {
-            "ticker": "KXHIGHTATL-27JAN01-T54",
-            "title": "Will the maximum temperature be <54° on Jan 1, 2027?",
-            "bracket": "Will the maximum temperature be <54° on Jan 1, 2027?",
-            "yes_ask": 0.01,
-            "no_ask": 1.0,
-            "close_time": "2027-01-02T04:59:00Z",
-            "lowest_no_ask": false
-          },
-          {
-            "ticker": "KXHIGHTATL-27JAN01-B60.5",
-            "title": "Will the maximum temperature be 60-61° on Jan 1, 2027?",
-            "bracket": "60-61°",
-            "yes_ask": 0.01,
-            "no_ask": 1.0,
-            "close_time": "2027-01-02T04:59:00Z",
-            "lowest_no_ask": false
-          },
-          {
-            "ticker": "KXHIGHTATL-27JAN01-B58.5",
-            "title": "Will the maximum temperature be 58-59° on Jan 1, 2027?",
-            "bracket": "58-59°",
-            "yes_ask": 1.0,
-            "no_ask": 0.01,
-            "close_time": "2027-01-02T04:59:00Z",
-            "lowest_no_ask": true
-          },
-          {
-            "ticker": "KXHIGHTATL-27JAN01-B56.5",
-            "title": "Will the maximum temperature be 56-57° on Jan 1, 2027?",
-            "bracket": "56-57°",
-            "yes_ask": 0.01,
-            "no_ask": 1.0,
-            "close_time": "2027-01-02T04:59:00Z",
-            "lowest_no_ask": false
-          },
-          {
-            "ticker": "KXHIGHTATL-27JAN01-B54.5",
-            "title": "Will the maximum temperature be 54-55° on Jan 1, 2027?",
-            "bracket": "54-55°",
-            "yes_ask": 0.01,
-            "no_ask": 1.0,
-            "close_time": "2027-01-02T04:59:00Z",
-            "lowest_no_ask": false
-          }
-        ]
-      },
-      "Austin": {
-        "series_ticker": "KXHIGHAUS",
-        "markets": [
-          {
-            "ticker": "KXHIGHAUS-27JAN01-T83",
-            "title": "Will the maximum temperature be >83° on Jan 1, 2027?",
-            "bracket": "Will the maximum temperature be >83° on Jan 1, 2027?",
-            "yes_ask": 0.01,
-            "no_ask": 1.0,
-            "close_time": "2027-01-02T05:59:00Z",
-            "lowest_no_ask": false
-          },
-          {
-            "ticker": "KXHIGHAUS-27JAN01-T76",
-            "title": "Will the maximum temperature be <76° on Jan 1, 2027?",
-            "bracket": "Will the maximum temperature be <76° on Jan 1, 2027?",
-            "yes_ask": 0.01,
-            "no_ask": 1.0,
-            "close_time": "2027-01-02T05:59:00Z",
-            "lowest_no_ask": false
-          },
-          {
-            "ticker": "KXHIGHAUS-27JAN01-B82.5",
-            "title": "Will the maximum temperature be 82-83° on Jan 1, 2027?",
-            "bracket": "82-83°",
-            "yes_ask": 0.01,
-            "no_ask": 1.0,
-            "close_time": "2027-01-02T05:59:00Z",
-            "lowest_no_ask": false
-          },
-          {
-            "ticker": "KXHIGHAUS-27JAN01-B80.5",
-            "title": "Will the maximum temperature be 80-81° on Jan 1, 2027?",
-            "bracket": "80-81°",
-            "yes_ask": 1.0,
-            "no_ask": 0.01,
-            "close_time": "2027-01-02T05:59:00Z",
-            "lowest_no_ask": true
-          },
-          {
-            "ticker": "KXHIGHAUS-27JAN01-B78.5",
-            "title": "Will the maximum temperature be 78-79° on Jan 1, 2027?",
-            "bracket": "78-79°",
-            "yes_ask": 0.01,
-            "no_ask": 1.0,
-            "close_time": "2027-01-02T05:59:00Z",
-            "lowest_no_ask": false
-          },
-          {
-            "ticker": "KXHIGHAUS-27JAN01-B76.5",
-            "title": "Will the maximum temperature be 76-77° on Jan 1, 2027?",
-            "bracket": "76-77°",
-            "yes_ask": 0.01,
-            "no_ask": 1.0,
-            "close_time": "2027-01-02T05:59:00Z",
-            "lowest_no_ask": false
-          }
-        ]
-      },
-      "Boston": {
-        "series_ticker": "KXHIGHTBOS",
-        "markets": [
-          {
-            "ticker": "KXHIGHTBOS-27JAN01-T46",
-            "title": "Will the maximum temperature be >46° on Jan 1, 2027?",
-            "bracket": "Will the maximum temperature be >46° on Jan 1, 2027?",
-            "yes_ask": 0.01,
-            "no_ask": 1.0,
-            "close_time": "2027-01-02T04:59:00Z",
-            "lowest_no_ask": false
-          },
-          {
-            "ticker": "KXHIGHTBOS-27JAN01-T39",
-            "title": "Will the maximum temperature be <39° on Jan 1, 2027?",
-            "bracket": "Will the maximum temperature be <39° on Jan 1, 2027?",
-            "yes_ask": 0.01,
-            "no_ask": 1.0,
-            "close_time": "2027-01-02T04:59:00Z",
-            "lowest_no_ask": false
-          },
-          {
-            "ticker": "KXHIGHTBOS-27JAN01-B45.5",
-            "title": "Will the maximum temperature be 45-46° on Jan 1, 2027?",
-            "bracket": "45-46°",
-            "yes_ask": 0.01,
-            "no_ask": 1.0,
-            "close_time": "2027-01-02T04:59:00Z",
-            "lowest_no_ask": false
-          },
-          {
-            "ticker": "KXHIGHTBOS-27JAN01-B43.5",
-            "title": "Will the maximum temperature be 43-44° on Jan 1, 2027?",
-            "bracket": "43-44°",
-            "yes_ask": 0.01,
-            "no_ask": 1.0,
-            "close_time": "2027-01-02T04:59:00Z",
-            "lowest_no_ask": false
-          },
-          {
-            "ticker": "KXHIGHTBOS-27JAN01-B41.5",
-            "title": "Will the maximum temperature be 41-42° on Jan 1, 2027?",
-            "bracket": "41-42°",
-            "yes_ask": 1.0,
-            "no_ask": 0.01,
-            "close_time": "2027-01-02T04:59:00Z",
-            "lowest_no_ask": true
-          },
-          {
-            "ticker": "KXHIGHTBOS-27JAN01-B39.5",
-            "title": "Will the maximum temperature be 39-40° on Jan 1, 2027?",
-            "bracket": "39-40°",
-            "yes_ask": 0.01,
-            "no_ask": 1.0,
-            "close_time": "2027-01-02T04:59:00Z",
-            "lowest_no_ask": false
-          }
-        ]
-      },
-      "Chicago": {
-        "series_ticker": "KXHIGHCHI",
-        "markets": [
-          {
-            "ticker": "KXHIGHCHI-27JAN01-T50",
-            "title": "Will the maximum temperature be >50° on Jan 1, 2027?",
-            "bracket": "Will the maximum temperature be >50° on Jan 1, 2027?",
-            "yes_ask": 0.01,
-            "no_ask": 1.0,
-            "close_time": "2027-01-02T05:59:00Z",
-            "lowest_no_ask": false
-          },
-          {
-            "ticker": "KXHIGHCHI-27JAN01-T43",
-            "title": "Will the maximum temperature be <43° on Jan 1, 2027?",
-            "bracket": "Will the maximum temperature be <43° on Jan 1, 2027?",
-            "yes_ask": 0.01,
-            "no_ask": 1.0,
-            "close_time": "2027-01-02T05:59:00Z",
-            "lowest_no_ask": false
-          },
-          {
-            "ticker": "KXHIGHCHI-27JAN01-B49.5",
-            "title": "Will the maximum temperature be 49-50° on Jan 1, 2027?",
-            "bracket": "49-50°",
-            "yes_ask": 0.01,
-            "no_ask": 1.0,
-            "close_time": "2027-01-02T05:59:00Z",
-            "lowest_no_ask": false
-          },
-          {
-            "ticker": "KXHIGHCHI-27JAN01-B47.5",
-            "title": "Will the maximum temperature be 47-48° on Jan 1, 2027?",
-            "bracket": "47-48°",
-            "yes_ask": 0.01,
-            "no_ask": 1.0,
-            "close_time": "2027-01-02T05:59:00Z",
-            "lowest_no_ask": false
-          },
-          {
-            "ticker": "KXHIGHCHI-27JAN01-B45.5",
-            "title": "Will the maximum temperature be 45-46° on Jan 1, 2027?",
-            "bracket": "45-46°",
-            "yes_ask": 0.01,
-            "no_ask": 1.0,
-            "close_time": "2027-01-02T05:59:00Z",
-            "lowest_no_ask": false
-          },
-          {
-            "ticker": "KXHIGHCHI-27JAN01-B43.5",
-            "title": "Will the maximum temperature be 43-44° on Jan 1, 2027?",
-            "bracket": "43-44°",
-            "yes_ask": 1.0,
-            "no_ask": 0.01,
-            "close_time": "2027-01-02T05:59:00Z",
-            "lowest_no_ask": true
-          }
-        ]
-      },
-      "Dallas": {
-        "series_ticker": "KXHIGHTDAL",
-        "markets": [
-          {
-            "ticker": "KXHIGHTDAL-27JAN01-T80",
-            "title": "Will the maximum temperature be >80° on Jan 1, 2027?",
-            "bracket": "Will the maximum temperature be >80° on Jan 1, 2027?",
-            "yes_ask": 0.01,
-            "no_ask": 1.0,
-            "close_time": "2027-01-02T05:59:00Z",
-            "lowest_no_ask": false
-          },
-          {
-            "ticker": "KXHIGHTDAL-27JAN01-T73",
-            "title": "Will the maximum temperature be <73° on Jan 1, 2027?",
-            "bracket": "Will the maximum temperature be <73° on Jan 1, 2027?",
-            "yes_ask": 0.01,
-            "no_ask": 1.0,
-            "close_time": "2027-01-02T05:59:00Z",
-            "lowest_no_ask": false
-          },
-          {
-            "ticker": "KXHIGHTDAL-27JAN01-B79.5",
-            "title": "Will the maximum temperature be 79-80° on Jan 1, 2027?",
-            "bracket": "79-80°",
-            "yes_ask": 0.01,
-            "no_ask": 1.0,
-            "close_time": "2027-01-02T05:59:00Z",
-            "lowest_no_ask": false
-          },
-          {
-            "ticker": "KXHIGHTDAL-27JAN01-B77.5",
-            "title": "Will the maximum temperature be 77-78° on Jan 1, 2027?",
-            "bracket": "77-78°",
-            "yes_ask": 1.0,
-            "no_ask": 0.01,
-            "close_time": "2027-01-02T05:59:00Z",
-            "lowest_no_ask": true
-          },
-          {
-            "ticker": "KXHIGHTDAL-27JAN01-B75.5",
-            "title": "Will the maximum temperature be 75-76° on Jan 1, 2027?",
-            "bracket": "75-76°",
-            "yes_ask": 0.01,
-            "no_ask": 1.0,
-            "close_time": "2027-01-02T05:59:00Z",
-            "lowest_no_ask": false
-          },
-          {
-            "ticker": "KXHIGHTDAL-27JAN01-B73.5",
-            "title": "Will the maximum temperature be 73-74° on Jan 1, 2027?",
-            "bracket": "73-74°",
-            "yes_ask": 0.01,
-            "no_ask": 1.0,
-            "close_time": "2027-01-02T05:59:00Z",
-            "lowest_no_ask": false
-          }
-        ]
-      },
-      "Houston": {
-        "series_ticker": "KXHIGHTHOU",
-        "markets": [
-          {
-            "ticker": "KXHIGHTHOU-27JAN01-T81",
-            "title": "Will the maximum temperature be >81° on Jan 1, 2027?",
-            "bracket": "Will the maximum temperature be >81° on Jan 1, 2027?",
-            "yes_ask": 0.01,
-            "no_ask": 1.0,
-            "close_time": "2027-01-02T05:59:00Z",
-            "lowest_no_ask": false
-          },
-          {
-            "ticker": "KXHIGHTHOU-27JAN01-T74",
-            "title": "Will the maximum temperature be <74° on Jan 1, 2027?",
-            "bracket": "Will the maximum temperature be <74° on Jan 1, 2027?",
-            "yes_ask": 0.01,
-            "no_ask": 1.0,
-            "close_time": "2027-01-02T05:59:00Z",
-            "lowest_no_ask": false
-          },
-          {
-            "ticker": "KXHIGHTHOU-27JAN01-B80.5",
-            "title": "Will the maximum temperature be 80-81° on Jan 1, 2027?",
-            "bracket": "80-81°",
-            "yes_ask": 0.01,
-            "no_ask": 1.0,
-            "close_time": "2027-01-02T05:59:00Z",
-            "lowest_no_ask": false
-          },
-          {
-            "ticker": "KXHIGHTHOU-27JAN01-B78.5",
-            "title": "Will the maximum temperature be 78-79° on Jan 1, 2027?",
-            "bracket": "78-79°",
-            "yes_ask": 1.0,
-            "no_ask": 0.01,
-            "close_time": "2027-01-02T05:59:00Z",
-            "lowest_no_ask": true
-          },
-          {
-            "ticker": "KXHIGHTHOU-27JAN01-B76.5",
-            "title": "Will the maximum temperature be 76-77° on Jan 1, 2027?",
-            "bracket": "76-77°",
-            "yes_ask": 0.01,
-            "no_ask": 1.0,
-            "close_time": "2027-01-02T05:59:00Z",
-            "lowest_no_ask": false
-          },
-          {
-            "ticker": "KXHIGHTHOU-27JAN01-B74.5",
-            "title": "Will the maximum temperature be 74-75° on Jan 1, 2027?",
-            "bracket": "74-75°",
-            "yes_ask": 0.01,
-            "no_ask": 1.0,
-            "close_time": "2027-01-02T05:59:00Z",
-            "lowest_no_ask": false
-          }
-        ]
-      },
-      "Las Vegas": {
-        "series_ticker": "KXHIGHTLV",
-        "markets": [
-          {
-            "ticker": "KXHIGHTLV-27JAN01-T62",
-            "title": "Will the maximum temperature be >62° on Jan 1, 2027?",
-            "bracket": "Will the maximum temperature be >62° on Jan 1, 2027?",
-            "yes_ask": 0.04,
-            "no_ask": 0.97,
-            "close_time": "2027-01-02T07:59:00Z",
-            "lowest_no_ask": false
-          },
-          {
-            "ticker": "KXHIGHTLV-27JAN01-T55",
-            "title": "Will the maximum temperature be <55° on Jan 1, 2027?",
-            "bracket": "Will the maximum temperature be <55° on Jan 1, 2027?",
-            "yes_ask": 0.01,
-            "no_ask": 1.0,
-            "close_time": "2027-01-02T07:59:00Z",
-            "lowest_no_ask": false
-          },
-          {
-            "ticker": "KXHIGHTLV-27JAN01-B61.5",
-            "title": "Will the maximum temperature be 61-62° on Jan 1, 2027?",
-            "bracket": "61-62°",
-            "yes_ask": 0.98,
-            "no_ask": 0.07,
-            "close_time": "2027-01-02T07:59:00Z",
-            "lowest_no_ask": true
-          },
-          {
-            "ticker": "KXHIGHTLV-27JAN01-B59.5",
-            "title": "Will the maximum temperature be 59-60° on Jan 1, 2027?",
-            "bracket": "59-60°",
-            "yes_ask": 0.01,
-            "no_ask": 1.0,
-            "close_time": "2027-01-02T07:59:00Z",
-            "lowest_no_ask": false
-          },
-          {
-            "ticker": "KXHIGHTLV-27JAN01-B57.5",
-            "title": "Will the maximum temperature be 57-58° on Jan 1, 2027?",
-            "bracket": "57-58°",
-            "yes_ask": 0.01,
-            "no_ask": 1.0,
-            "close_time": "2027-01-02T07:59:00Z",
-            "lowest_no_ask": false
-          },
-          {
-            "ticker": "KXHIGHTLV-27JAN01-B55.5",
-            "title": "Will the maximum temperature be 55-56° on Jan 1, 2027?",
-            "bracket": "55-56°",
-            "yes_ask": 0.01,
-            "no_ask": 1.0,
-            "close_time": "2027-01-02T07:59:00Z",
-            "lowest_no_ask": false
-          }
-        ]
-      },
-      "Los Angeles": {
-        "series_ticker": "KXHIGHLAX",
-        "markets": [
-          {
-            "ticker": "KXHIGHLAX-27JAN01-T68",
-            "title": "Will the maximum temperature be >68° on Jan 1, 2027?",
-            "bracket": "Will the maximum temperature be >68° on Jan 1, 2027?",
-            "yes_ask": 0.01,
-            "no_ask": 1.0,
-            "close_time": "2027-01-02T07:59:00Z",
-            "lowest_no_ask": false
-          },
-          {
-            "ticker": "KXHIGHLAX-27JAN01-T61",
-            "title": "Will the maximum temperature be <61° on Jan 1, 2027?",
-            "bracket": "Will the maximum temperature be <61° on Jan 1, 2027?",
-            "yes_ask": 0.01,
-            "no_ask": 1.0,
-            "close_time": "2027-01-02T07:59:00Z",
-            "lowest_no_ask": false
-          },
-          {
-            "ticker": "KXHIGHLAX-27JAN01-B67.5",
-            "title": "Will the maximum temperature be 67-68° on Jan 1, 2027?",
-            "bracket": "67-68°",
-            "yes_ask": 0.01,
-            "no_ask": 1.0,
-            "close_time": "2027-01-02T07:59:00Z",
-            "lowest_no_ask": false
-          },
-          {
-            "ticker": "KXHIGHLAX-27JAN01-B65.5",
-            "title": "Will the maximum temperature be 65-66° on Jan 1, 2027?",
-            "bracket": "65-66°",
-            "yes_ask": 0.01,
-            "no_ask": 1.0,
-            "close_time": "2027-01-02T07:59:00Z",
-            "lowest_no_ask": false
-          },
-          {
-            "ticker": "KXHIGHLAX-27JAN01-B63.5",
-            "title": "Will the maximum temperature be 63-64° on Jan 1, 2027?",
-            "bracket": "63-64°",
-            "yes_ask": 1.0,
-            "no_ask": 0.01,
-            "close_time": "2027-01-02T07:59:00Z",
-            "lowest_no_ask": true
-          },
-          {
-            "ticker": "KXHIGHLAX-27JAN01-B61.5",
-            "title": "Will the maximum temperature be 61-62° on Jan 1, 2027?",
-            "bracket": "61-62°",
-            "yes_ask": 0.01,
-            "no_ask": 1.0,
-            "close_time": "2027-01-02T07:59:00Z",
-            "lowest_no_ask": false
-          }
-        ]
-      },
-      "Miami": {
-        "series_ticker": "KXHIGHMIA",
-        "markets": [
-          {
-            "ticker": "KXHIGHMIA-27JAN01-T77",
-            "title": "Will the maximum temperature be >77° on Jan 1, 2027?",
-            "bracket": "Will the maximum temperature be >77° on Jan 1, 2027?",
-            "yes_ask": 0.01,
-            "no_ask": 1.0,
-            "close_time": "2027-01-02T04:59:00Z",
-            "lowest_no_ask": false
-          },
-          {
-            "ticker": "KXHIGHMIA-27JAN01-T70",
-            "title": "Will the maximum temperature be <70° on Jan 1, 2027?",
-            "bracket": "Will the maximum temperature be <70° on Jan 1, 2027?",
-            "yes_ask": 0.01,
-            "no_ask": 1.0,
-            "close_time": "2027-01-02T04:59:00Z",
-            "lowest_no_ask": false
-          },
-          {
-            "ticker": "KXHIGHMIA-27JAN01-B76.5",
-            "title": "Will the maximum temperature be 76-77° on Jan 1, 2027?",
-            "bracket": "76-77°",
-            "yes_ask": 0.01,
-            "no_ask": 1.0,
-            "close_time": "2027-01-02T04:59:00Z",
-            "lowest_no_ask": false
-          },
-          {
-            "ticker": "KXHIGHMIA-27JAN01-B74.5",
-            "title": "Will the maximum temperature be 74-75° on Jan 1, 2027?",
-            "bracket": "74-75°",
-            "yes_ask": 1.0,
-            "no_ask": 0.01,
-            "close_time": "2027-01-02T04:59:00Z",
-            "lowest_no_ask": true
-          },
-          {
-            "ticker": "KXHIGHMIA-27JAN01-B72.5",
-            "title": "Will the maximum temperature be 72-73° on Jan 1, 2027?",
-            "bracket": "72-73°",
-            "yes_ask": 0.01,
-            "no_ask": 1.0,
-            "close_time": "2027-01-02T04:59:00Z",
-            "lowest_no_ask": false
-          },
-          {
-            "ticker": "KXHIGHMIA-27JAN01-B70.5",
-            "title": "Will the maximum temperature be 70-71° on Jan 1, 2027?",
-            "bracket": "70-71°",
-            "yes_ask": 0.01,
-            "no_ask": 1.0,
-            "close_time": "2027-01-02T04:59:00Z",
-            "lowest_no_ask": false
-          }
-        ]
-      },
-      "Minneapolis": {
-        "series_ticker": "KXHIGHTMIN",
-        "markets": [
-          {
-            "ticker": "KXHIGHTMIN-27JAN01-T43",
-            "title": "Will the maximum temperature be >43° on Jan 1, 2027?",
-            "bracket": "Will the maximum temperature be >43° on Jan 1, 2027?",
-            "yes_ask": 0.01,
-            "no_ask": 1.0,
-            "close_time": "2027-01-02T05:59:00Z",
-            "lowest_no_ask": false
-          },
-          {
-            "ticker": "KXHIGHTMIN-27JAN01-T36",
-            "title": "Will the maximum temperature be <36° on Jan 1, 2027?",
-            "bracket": "Will the maximum temperature be <36° on Jan 1, 2027?",
-            "yes_ask": 1.0,
-            "no_ask": 0.02,
-            "close_time": "2027-01-02T05:59:00Z",
-            "lowest_no_ask": true
-          },
-          {
-            "ticker": "KXHIGHTMIN-27JAN01-B42.5",
-            "title": "Will the maximum temperature be 42-43° on Jan 1, 2027?",
-            "bracket": "42-43°",
-            "yes_ask": 0.01,
-            "no_ask": 1.0,
-            "close_time": "2027-01-02T05:59:00Z",
-            "lowest_no_ask": false
-          },
-          {
-            "ticker": "KXHIGHTMIN-27JAN01-B40.5",
-            "title": "Will the maximum temperature be 40-41° on Jan 1, 2027?",
-            "bracket": "40-41°",
-            "yes_ask": 0.01,
-            "no_ask": 1.0,
-            "close_time": "2027-01-02T05:59:00Z",
-            "lowest_no_ask": false
-          },
-          {
-            "ticker": "KXHIGHTMIN-27JAN01-B38.5",
-            "title": "Will the maximum temperature be 38-39° on Jan 1, 2027?",
-            "bracket": "38-39°",
-            "yes_ask": 0.01,
-            "no_ask": 1.0,
-            "close_time": "2027-01-02T05:59:00Z",
-            "lowest_no_ask": false
-          },
-          {
-            "ticker": "KXHIGHTMIN-27JAN01-B36.5",
-            "title": "Will the maximum temperature be 36-37° on Jan 1, 2027?",
-            "bracket": "36-37°",
-            "yes_ask": 0.01,
-            "no_ask": 1.0,
-            "close_time": "2027-01-02T05:59:00Z",
-            "lowest_no_ask": false
-          }
-        ]
-      },
-      "NYC": {
-        "series_ticker": "KXHIGHNY",
-        "markets": [
-          {
-            "ticker": "KXHIGHNY-27JAN01-T49",
-            "title": "Will the maximum temperature be >49° on Jan 1, 2027?",
-            "bracket": "Will the maximum temperature be >49° on Jan 1, 2027?",
-            "yes_ask": 0.01,
-            "no_ask": 1.0,
-            "close_time": "2027-01-02T04:59:00Z",
-            "lowest_no_ask": false
-          },
-          {
-            "ticker": "KXHIGHNY-27JAN01-T42",
-            "title": "Will the maximum temperature be <42° on Jan 1, 2027?",
-            "bracket": "Will the maximum temperature be <42° on Jan 1, 2027?",
-            "yes_ask": 0.01,
-            "no_ask": 1.0,
-            "close_time": "2027-01-02T04:59:00Z",
-            "lowest_no_ask": false
-          },
-          {
-            "ticker": "KXHIGHNY-27JAN01-B48.5",
-            "title": "Will the maximum temperature be 48-49° on Jan 1, 2027?",
-            "bracket": "48-49°",
-            "yes_ask": 0.01,
-            "no_ask": 1.0,
-            "close_time": "2027-01-02T04:59:00Z",
-            "lowest_no_ask": false
-          },
-          {
-            "ticker": "KXHIGHNY-27JAN01-B46.5",
-            "title": "Will the maximum temperature be 46-47° on Jan 1, 2027?",
-            "bracket": "46-47°",
-            "yes_ask": 0.01,
-            "no_ask": 1.0,
-            "close_time": "2027-01-02T04:59:00Z",
-            "lowest_no_ask": false
-          },
-          {
-            "ticker": "KXHIGHNY-27JAN01-B44.5",
-            "title": "Will the maximum temperature be 44-45° on Jan 1, 2027?",
-            "bracket": "44-45°",
-            "yes_ask": 1.0,
-            "no_ask": 0.01,
-            "close_time": "2027-01-02T04:59:00Z",
-            "lowest_no_ask": true
-          },
-          {
-            "ticker": "KXHIGHNY-27JAN01-B42.5",
-            "title": "Will the maximum temperature be 42-43° on Jan 1, 2027?",
-            "bracket": "42-43°",
-            "yes_ask": 0.01,
-            "no_ask": 1.0,
-            "close_time": "2027-01-02T04:59:00Z",
-            "lowest_no_ask": false
-          }
-        ]
-      },
-      "New Orleans": {
-        "series_ticker": "KXHIGHTNOLA",
-        "markets": [
-          {
-            "ticker": "KXHIGHTNOLA-27JAN01-T73",
-            "title": "Will the maximum temperature be >73° on Jan 1, 2027?",
-            "bracket": "Will the maximum temperature be >73° on Jan 1, 2027?",
-            "yes_ask": 0.01,
-            "no_ask": 1.0,
-            "close_time": "2027-01-02T05:59:00Z",
-            "lowest_no_ask": false
-          },
-          {
-            "ticker": "KXHIGHTNOLA-27JAN01-T66",
-            "title": "Will the maximum temperature be <66° on Jan 1, 2027?",
-            "bracket": "Will the maximum temperature be <66° on Jan 1, 2027?",
-            "yes_ask": 0.01,
-            "no_ask": 1.0,
-            "close_time": "2027-01-02T05:59:00Z",
-            "lowest_no_ask": false
-          },
-          {
-            "ticker": "KXHIGHTNOLA-27JAN01-B72.5",
-            "title": "Will the maximum temperature be 72-73° on Jan 1, 2027?",
-            "bracket": "72-73°",
-            "yes_ask": 0.02,
-            "no_ask": 0.99,
-            "close_time": "2027-01-02T05:59:00Z",
-            "lowest_no_ask": false
-          },
-          {
-            "ticker": "KXHIGHTNOLA-27JAN01-B70.5",
-            "title": "Will the maximum temperature be 70-71° on Jan 1, 2027?",
-            "bracket": "70-71°",
-            "yes_ask": 1.0,
-            "no_ask": 0.01,
-            "close_time": "2027-01-02T05:59:00Z",
-            "lowest_no_ask": true
-          },
-          {
-            "ticker": "KXHIGHTNOLA-27JAN01-B68.5",
-            "title": "Will the maximum temperature be 68-69° on Jan 1, 2027?",
-            "bracket": "68-69°",
-            "yes_ask": 0.01,
-            "no_ask": 1.0,
-            "close_time": "2027-01-02T05:59:00Z",
-            "lowest_no_ask": false
-          },
-          {
-            "ticker": "KXHIGHTNOLA-27JAN01-B66.5",
-            "title": "Will the maximum temperature be 66-67° on Jan 1, 2027?",
-            "bracket": "66-67°",
-            "yes_ask": 0.01,
-            "no_ask": 1.0,
-            "close_time": "2027-01-02T05:59:00Z",
-            "lowest_no_ask": false
-          }
-        ]
-      },
-      "Oklahoma City": {
-        "series_ticker": "KXHIGHTOKC",
-        "markets": [
-          {
-            "ticker": "KXHIGHTOKC-27JAN01-T72",
-            "title": "Will the maximum temperature be >72° on Jan 1, 2027?",
-            "bracket": "Will the maximum temperature be >72° on Jan 1, 2027?",
-            "yes_ask": 0.01,
-            "no_ask": 1.0,
-            "close_time": "2027-01-02T05:59:00Z",
-            "lowest_no_ask": false
-          },
-          {
-            "ticker": "KXHIGHTOKC-27JAN01-T65",
-            "title": "Will the maximum temperature be <65° on Jan 1, 2027?",
-            "bracket": "Will the maximum temperature be <65° on Jan 1, 2027?",
-            "yes_ask": 0.01,
-            "no_ask": 1.0,
-            "close_time": "2027-01-02T05:59:00Z",
-            "lowest_no_ask": false
-          },
-          {
-            "ticker": "KXHIGHTOKC-27JAN01-B71.5",
-            "title": "Will the maximum temperature be 71-72° on Jan 1, 2027?",
-            "bracket": "71-72°",
-            "yes_ask": 0.01,
-            "no_ask": 1.0,
-            "close_time": "2027-01-02T05:59:00Z",
-            "lowest_no_ask": false
-          },
-          {
-            "ticker": "KXHIGHTOKC-27JAN01-B69.5",
-            "title": "Will the maximum temperature be 69-70° on Jan 1, 2027?",
-            "bracket": "69-70°",
-            "yes_ask": 0.01,
-            "no_ask": 1.0,
-            "close_time": "2027-01-02T05:59:00Z",
-            "lowest_no_ask": false
-          },
-          {
-            "ticker": "KXHIGHTOKC-27JAN01-B67.5",
-            "title": "Will the maximum temperature be 67-68° on Jan 1, 2027?",
-            "bracket": "67-68°",
-            "yes_ask": 0.01,
-            "no_ask": 1.0,
-            "close_time": "2027-01-02T05:59:00Z",
-            "lowest_no_ask": false
-          },
-          {
-            "ticker": "KXHIGHTOKC-27JAN01-B65.5",
-            "title": "Will the maximum temperature be 65-66° on Jan 1, 2027?",
-            "bracket": "65-66°",
-            "yes_ask": 1.0,
-            "no_ask": 0.01,
-            "close_time": "2027-01-02T05:59:00Z",
-            "lowest_no_ask": true
-          }
-        ]
-      },
-      "Philadelphia": {
-        "series_ticker": "KXHIGHPHIL",
-        "markets": [
-          {
-            "ticker": "KXHIGHPHIL-27JAN01-T52",
-            "title": "Will the maximum temperature be >52° on Jan 1, 2027?",
-            "bracket": "Will the maximum temperature be >52° on Jan 1, 2027?",
-            "yes_ask": 0.01,
-            "no_ask": 1.0,
-            "close_time": "2027-01-02T04:59:00Z",
-            "lowest_no_ask": false
-          },
-          {
-            "ticker": "KXHIGHPHIL-27JAN01-T45",
-            "title": "Will the maximum temperature be <45° on Jan 1, 2027?",
-            "bracket": "Will the maximum temperature be <45° on Jan 1, 2027?",
-            "yes_ask": 0.01,
-            "no_ask": 1.0,
-            "close_time": "2027-01-02T04:59:00Z",
-            "lowest_no_ask": false
-          },
-          {
-            "ticker": "KXHIGHPHIL-27JAN01-B51.5",
-            "title": "Will the maximum temperature be 51-52° on Jan 1, 2027?",
-            "bracket": "51-52°",
-            "yes_ask": 0.01,
-            "no_ask": 1.0,
-            "close_time": "2027-01-02T04:59:00Z",
-            "lowest_no_ask": false
-          },
-          {
-            "ticker": "KXHIGHPHIL-27JAN01-B49.5",
-            "title": "Will the maximum temperature be 49-50° on Jan 1, 2027?",
-            "bracket": "49-50°",
-            "yes_ask": 0.01,
-            "no_ask": 1.0,
-            "close_time": "2027-01-02T04:59:00Z",
-            "lowest_no_ask": false
-          },
-          {
-            "ticker": "KXHIGHPHIL-27JAN01-B47.5",
-            "title": "Will the maximum temperature be 47-48° on Jan 1, 2027?",
-            "bracket": "47-48°",
-            "yes_ask": 0.02,
-            "no_ask": 0.99,
-            "close_time": "2027-01-02T04:59:00Z",
-            "lowest_no_ask": false
-          },
-          {
-            "ticker": "KXHIGHPHIL-27JAN01-B45.5",
-            "title": "Will the maximum temperature be 45-46° on Jan 1, 2027?",
-            "bracket": "45-46°",
-            "yes_ask": 0.99,
-            "no_ask": 0.03,
-            "close_time": "2027-01-02T04:59:00Z",
-            "lowest_no_ask": true
-          }
-        ]
-      },
-      "Phoenix": {
-        "series_ticker": "KXHIGHTPHX",
-        "markets": [
-          {
-            "ticker": "KXHIGHTPHX-27JAN01-T81",
-            "title": "Will the maximum temperature be >81° on Jan 1, 2027?",
-            "bracket": "Will the maximum temperature be >81° on Jan 1, 2027?",
-            "yes_ask": 0.01,
-            "no_ask": 1.0,
-            "close_time": "2027-01-02T06:59:00Z",
-            "lowest_no_ask": false
-          },
-          {
-            "ticker": "KXHIGHTPHX-27JAN01-T74",
-            "title": "Will the maximum temperature be <74° on Jan 1, 2027?",
-            "bracket": "Will the maximum temperature be <74° on Jan 1, 2027?",
-            "yes_ask": 0.01,
-            "no_ask": 1.0,
-            "close_time": "2027-01-02T06:59:00Z",
-            "lowest_no_ask": false
-          },
-          {
-            "ticker": "KXHIGHTPHX-27JAN01-B80.5",
-            "title": "Will the maximum temperature be 80-81° on Jan 1, 2027?",
-            "bracket": "80-81°",
-            "yes_ask": 0.01,
-            "no_ask": 1.0,
-            "close_time": "2027-01-02T06:59:00Z",
-            "lowest_no_ask": false
-          },
-          {
-            "ticker": "KXHIGHTPHX-27JAN01-B78.5",
-            "title": "Will the maximum temperature be 78-79° on Jan 1, 2027?",
-            "bracket": "78-79°",
-            "yes_ask": 0.01,
-            "no_ask": 1.0,
-            "close_time": "2027-01-02T06:59:00Z",
-            "lowest_no_ask": false
-          },
-          {
-            "ticker": "KXHIGHTPHX-27JAN01-B76.5",
-            "title": "Will the maximum temperature be 76-77° on Jan 1, 2027?",
-            "bracket": "76-77°",
-            "yes_ask": 1.0,
-            "no_ask": 0.02,
-            "close_time": "2027-01-02T06:59:00Z",
-            "lowest_no_ask": true
-          },
-          {
-            "ticker": "KXHIGHTPHX-27JAN01-B74.5",
-            "title": "Will the maximum temperature be 74-75° on Jan 1, 2027?",
-            "bracket": "74-75°",
-            "yes_ask": 0.01,
-            "no_ask": 1.0,
-            "close_time": "2027-01-02T06:59:00Z",
-            "lowest_no_ask": false
-          }
-        ]
-      },
-      "San Antonio": {
-        "series_ticker": "KXHIGHTSATX",
-        "markets": [
-          {
-            "ticker": "KXHIGHTSATX-27JAN01-T82",
-            "title": "Will the maximum temperature be >82° on Jan 1, 2027?",
-            "bracket": "Will the maximum temperature be >82° on Jan 1, 2027?",
-            "yes_ask": 0.02,
-            "no_ask": 1.0,
-            "close_time": "2027-01-02T05:59:00Z",
-            "lowest_no_ask": false
-          },
-          {
-            "ticker": "KXHIGHTSATX-27JAN01-T75",
-            "title": "Will the maximum temperature be <75° on Jan 1, 2027?",
-            "bracket": "Will the maximum temperature be <75° on Jan 1, 2027?",
-            "yes_ask": 0.01,
-            "no_ask": 1.0,
-            "close_time": "2027-01-02T05:59:00Z",
-            "lowest_no_ask": false
-          },
-          {
-            "ticker": "KXHIGHTSATX-27JAN01-B81.5",
-            "title": "Will the maximum temperature be 81-82° on Jan 1, 2027?",
-            "bracket": "81-82°",
-            "yes_ask": 1.0,
-            "no_ask": 0.01,
-            "close_time": "2027-01-02T05:59:00Z",
-            "lowest_no_ask": true
-          },
-          {
-            "ticker": "KXHIGHTSATX-27JAN01-B79.5",
-            "title": "Will the maximum temperature be 79-80° on Jan 1, 2027?",
-            "bracket": "79-80°",
-            "yes_ask": 0.01,
-            "no_ask": 1.0,
-            "close_time": "2027-01-02T05:59:00Z",
-            "lowest_no_ask": false
-          },
-          {
-            "ticker": "KXHIGHTSATX-27JAN01-B77.5",
-            "title": "Will the maximum temperature be 77-78° on Jan 1, 2027?",
-            "bracket": "77-78°",
-            "yes_ask": 0.01,
-            "no_ask": 1.0,
-            "close_time": "2027-01-02T05:59:00Z",
-            "lowest_no_ask": false
-          },
-          {
-            "ticker": "KXHIGHTSATX-27JAN01-B75.5",
-            "title": "Will the maximum temperature be 75-76° on Jan 1, 2027?",
-            "bracket": "75-76°",
-            "yes_ask": 0.01,
-            "no_ask": 1.0,
-            "close_time": "2027-01-02T05:59:00Z",
-            "lowest_no_ask": false
-          }
-        ]
-      },
-      "San Francisco": {
-        "series_ticker": "KXHIGHTSFO",
-        "markets": [
-          {
-            "ticker": "KXHIGHTSFO-27JAN01-T58",
-            "title": "Will the maximum temperature be >58° on Jan 1, 2027?",
-            "bracket": "Will the maximum temperature be >58° on Jan 1, 2027?",
-            "yes_ask": 0.01,
-            "no_ask": 1.0,
-            "close_time": "2027-01-02T07:59:00Z",
-            "lowest_no_ask": false
-          },
-          {
-            "ticker": "KXHIGHTSFO-27JAN01-T51",
-            "title": "Will the maximum temperature be <51° on Jan 1, 2027?",
-            "bracket": "Will the maximum temperature be <51° on Jan 1, 2027?",
-            "yes_ask": 0.01,
-            "no_ask": 1.0,
-            "close_time": "2027-01-02T07:59:00Z",
-            "lowest_no_ask": false
-          },
-          {
-            "ticker": "KXHIGHTSFO-27JAN01-B57.5",
-            "title": "Will the maximum temperature be 57-58° on Jan 1, 2027?",
-            "bracket": "57-58°",
-            "yes_ask": 0.03,
-            "no_ask": 0.98,
-            "close_time": "2027-01-02T07:59:00Z",
-            "lowest_no_ask": false
-          },
-          {
-            "ticker": "KXHIGHTSFO-27JAN01-B55.5",
-            "title": "Will the maximum temperature be 55-56° on Jan 1, 2027?",
-            "bracket": "55-56°",
-            "yes_ask": 0.97,
-            "no_ask": 0.05,
-            "close_time": "2027-01-02T07:59:00Z",
-            "lowest_no_ask": true
-          },
-          {
-            "ticker": "KXHIGHTSFO-27JAN01-B53.5",
-            "title": "Will the maximum temperature be 53-54° on Jan 1, 2027?",
-            "bracket": "53-54°",
-            "yes_ask": 0.01,
-            "no_ask": 1.0,
-            "close_time": "2027-01-02T07:59:00Z",
-            "lowest_no_ask": false
-          },
-          {
-            "ticker": "KXHIGHTSFO-27JAN01-B51.5",
-            "title": "Will the maximum temperature be 51-52° on Jan 1, 2027?",
-            "bracket": "51-52°",
-            "yes_ask": 0.01,
-            "no_ask": 1.0,
-            "close_time": "2027-01-02T07:59:00Z",
-            "lowest_no_ask": false
-          }
-        ]
-      },
-      "Seattle": {
-        "series_ticker": "KXHIGHTSEA",
-        "markets": [
-          {
-            "ticker": "KXHIGHTSEA-27JAN01-T50",
-            "title": "Will the maximum temperature be >50° on Jan 1, 2027?",
-            "bracket": "Will the maximum temperature be >50° on Jan 1, 2027?",
-            "yes_ask": 0.01,
-            "no_ask": 1.0,
-            "close_time": "2027-01-02T07:59:00Z",
-            "lowest_no_ask": false
-          },
-          {
-            "ticker": "KXHIGHTSEA-27JAN01-T43",
-            "title": "Will the maximum temperature be <43° on Jan 1, 2027?",
-            "bracket": "Will the maximum temperature be <43° on Jan 1, 2027?",
-            "yes_ask": 0.01,
-            "no_ask": 1.0,
-            "close_time": "2027-01-02T07:59:00Z",
-            "lowest_no_ask": false
-          },
-          {
-            "ticker": "KXHIGHTSEA-27JAN01-B49.5",
-            "title": "Will the maximum temperature be 49-50° on Jan 1, 2027?",
-            "bracket": "49-50°",
-            "yes_ask": 1.0,
-            "no_ask": 0.01,
-            "close_time": "2027-01-02T07:59:00Z",
-            "lowest_no_ask": true
-          },
-          {
-            "ticker": "KXHIGHTSEA-27JAN01-B47.5",
-            "title": "Will the maximum temperature be 47-48° on Jan 1, 2027?",
-            "bracket": "47-48°",
-            "yes_ask": 0.01,
-            "no_ask": 1.0,
-            "close_time": "2027-01-02T07:59:00Z",
-            "lowest_no_ask": false
-          },
-          {
-            "ticker": "KXHIGHTSEA-27JAN01-B45.5",
-            "title": "Will the maximum temperature be 45-46° on Jan 1, 2027?",
-            "bracket": "45-46°",
-            "yes_ask": 0.01,
-            "no_ask": 1.0,
-            "close_time": "2027-01-02T07:59:00Z",
-            "lowest_no_ask": false
-          },
-          {
-            "ticker": "KXHIGHTSEA-27JAN01-B43.5",
-            "title": "Will the maximum temperature be 43-44° on Jan 1, 2027?",
-            "bracket": "43-44°",
-            "yes_ask": 0.01,
-            "no_ask": 1.0,
-            "close_time": "2027-01-02T07:59:00Z",
-            "lowest_no_ask": false
-          }
-        ]
-      },
-      "Washington DC": {
-        "series_ticker": "KXHIGHTDC",
-        "markets": [
-          {
-            "ticker": "KXHIGHTDC-27JAN01-T54",
-            "title": "Will the maximum temperature be >54° on Jan 1, 2027?",
-            "bracket": "Will the maximum temperature be >54° on Jan 1, 2027?",
-            "yes_ask": 0.01,
-            "no_ask": 1.0,
-            "close_time": "2027-01-02T04:59:00Z",
-            "lowest_no_ask": false
-          },
-          {
-            "ticker": "KXHIGHTDC-27JAN01-T47",
-            "title": "Will the maximum temperature be <47° on Jan 1, 2027?",
-            "bracket": "Will the maximum temperature be <47° on Jan 1, 2027?",
-            "yes_ask": 0.01,
-            "no_ask": 1.0,
-            "close_time": "2027-01-02T04:59:00Z",
-            "lowest_no_ask": false
-          },
-          {
-            "ticker": "KXHIGHTDC-27JAN01-B53.5",
-            "title": "Will the maximum temperature be 53-54° on Jan 1, 2027?",
-            "bracket": "53-54°",
-            "yes_ask": 0.01,
-            "no_ask": 1.0,
-            "close_time": "2027-01-02T04:59:00Z",
-            "lowest_no_ask": false
-          },
-          {
-            "ticker": "KXHIGHTDC-27JAN01-B51.5",
-            "title": "Will the maximum temperature be 51-52° on Jan 1, 2027?",
-            "bracket": "51-52°",
-            "yes_ask": 0.01,
-            "no_ask": 1.0,
-            "close_time": "2027-01-02T04:59:00Z",
-            "lowest_no_ask": false
-          },
-          {
-            "ticker": "KXHIGHTDC-27JAN01-B49.5",
-            "title": "Will the maximum temperature be 49-50° on Jan 1, 2027?",
-            "bracket": "49-50°",
-            "yes_ask": 1.0,
-            "no_ask": 0.01,
-            "close_time": "2027-01-02T04:59:00Z",
-            "lowest_no_ask": true
-          },
-          {
-            "ticker": "KXHIGHTDC-27JAN01-B47.5",
-            "title": "Will the maximum temperature be 47-48° on Jan 1, 2027?",
-            "bracket": "47-48°",
-            "yes_ask": 0.01,
-            "no_ask": 1.0,
-            "close_time": "2027-01-02T04:59:00Z",
-            "lowest_no_ask": false
-          }
-        ]
-      }
-    },
     "on Jan 2, 2027": {
       "Atlanta": {
         "series_ticker": "KXHIGHTATL",
@@ -1132,8 +9,8 @@
             "ticker": "KXHIGHTATL-27JAN02-T64",
             "title": "Will the maximum temperature be >64° on Jan 2, 2027?",
             "bracket": "Will the maximum temperature be >64° on Jan 2, 2027?",
-            "yes_ask": 0.24,
-            "no_ask": 0.78,
+            "yes_ask": 0.15,
+            "no_ask": 0.87,
             "close_time": "2027-01-03T04:59:00Z",
             "lowest_no_ask": false
           },
@@ -1150,8 +27,8 @@
             "ticker": "KXHIGHTATL-27JAN02-B63.5",
             "title": "Will the maximum temperature be 63-64° on Jan 2, 2027?",
             "bracket": "63-64°",
-            "yes_ask": 0.32,
-            "no_ask": 0.71,
+            "yes_ask": 0.39,
+            "no_ask": 0.65,
             "close_time": "2027-01-03T04:59:00Z",
             "lowest_no_ask": true
           },
@@ -1159,10 +36,10 @@
             "ticker": "KXHIGHTATL-27JAN02-B61.5",
             "title": "Will the maximum temperature be 61-62° on Jan 2, 2027?",
             "bracket": "61-62°",
-            "yes_ask": 0.32,
-            "no_ask": 0.71,
+            "yes_ask": 0.3,
+            "no_ask": 0.73,
             "close_time": "2027-01-03T04:59:00Z",
-            "lowest_no_ask": true
+            "lowest_no_ask": false
           },
           {
             "ticker": "KXHIGHTATL-27JAN02-B59.5",
@@ -1200,8 +77,8 @@
             "ticker": "KXHIGHAUS-27JAN02-T77",
             "title": "Will the maximum temperature be <77° on Jan 2, 2027?",
             "bracket": "Will the maximum temperature be <77° on Jan 2, 2027?",
-            "yes_ask": 0.13,
-            "no_ask": 0.89,
+            "yes_ask": 0.05,
+            "no_ask": 0.96,
             "close_time": "2027-01-03T05:59:00Z",
             "lowest_no_ask": false
           },
@@ -1218,8 +95,8 @@
             "ticker": "KXHIGHAUS-27JAN02-B81.5",
             "title": "Will the maximum temperature be 81-82° on Jan 2, 2027?",
             "bracket": "81-82°",
-            "yes_ask": 0.03,
-            "no_ask": 0.98,
+            "yes_ask": 0.05,
+            "no_ask": 0.96,
             "close_time": "2027-01-03T05:59:00Z",
             "lowest_no_ask": false
           },
@@ -1227,8 +104,8 @@
             "ticker": "KXHIGHAUS-27JAN02-B79.5",
             "title": "Will the maximum temperature be 79-80° on Jan 2, 2027?",
             "bracket": "79-80°",
-            "yes_ask": 0.29,
-            "no_ask": 0.72,
+            "yes_ask": 0.37,
+            "no_ask": 0.67,
             "close_time": "2027-01-03T05:59:00Z",
             "lowest_no_ask": false
           },
@@ -1236,8 +113,8 @@
             "ticker": "KXHIGHAUS-27JAN02-B77.5",
             "title": "Will the maximum temperature be 77-78° on Jan 2, 2027?",
             "bracket": "77-78°",
-            "yes_ask": 0.6,
-            "no_ask": 0.45,
+            "yes_ask": 0.59,
+            "no_ask": 0.44,
             "close_time": "2027-01-03T05:59:00Z",
             "lowest_no_ask": true
           }
@@ -1268,8 +145,8 @@
             "ticker": "KXHIGHTBOS-27JAN02-B43.5",
             "title": "Will the maximum temperature be 43-44° on Jan 2, 2027?",
             "bracket": "43-44°",
-            "yes_ask": 0.02,
-            "no_ask": 0.99,
+            "yes_ask": 0.01,
+            "no_ask": 1.0,
             "close_time": "2027-01-03T04:59:00Z",
             "lowest_no_ask": false
           },
@@ -1277,8 +154,8 @@
             "ticker": "KXHIGHTBOS-27JAN02-B41.5",
             "title": "Will the maximum temperature be 41-42° on Jan 2, 2027?",
             "bracket": "41-42°",
-            "yes_ask": 0.17,
-            "no_ask": 0.84,
+            "yes_ask": 0.08,
+            "no_ask": 0.93,
             "close_time": "2027-01-03T04:59:00Z",
             "lowest_no_ask": false
           },
@@ -1286,8 +163,8 @@
             "ticker": "KXHIGHTBOS-27JAN02-B39.5",
             "title": "Will the maximum temperature be 39-40° on Jan 2, 2027?",
             "bracket": "39-40°",
-            "yes_ask": 0.56,
-            "no_ask": 0.47,
+            "yes_ask": 0.57,
+            "no_ask": 0.44,
             "close_time": "2027-01-03T04:59:00Z",
             "lowest_no_ask": true
           },
@@ -1295,8 +172,8 @@
             "ticker": "KXHIGHTBOS-27JAN02-B37.5",
             "title": "Will the maximum temperature be 37-38° on Jan 2, 2027?",
             "bracket": "37-38°",
-            "yes_ask": 0.3,
-            "no_ask": 0.71,
+            "yes_ask": 0.38,
+            "no_ask": 0.65,
             "close_time": "2027-01-03T04:59:00Z",
             "lowest_no_ask": false
           }
@@ -1336,8 +213,8 @@
             "ticker": "KXHIGHCHI-27JAN02-B42.5",
             "title": "Will the maximum temperature be 42-43° on Jan 2, 2027?",
             "bracket": "42-43°",
-            "yes_ask": 0.26,
-            "no_ask": 0.77,
+            "yes_ask": 0.4,
+            "no_ask": 0.63,
             "close_time": "2027-01-03T05:59:00Z",
             "lowest_no_ask": false
           },
@@ -1345,8 +222,8 @@
             "ticker": "KXHIGHCHI-27JAN02-B40.5",
             "title": "Will the maximum temperature be 40-41° on Jan 2, 2027?",
             "bracket": "40-41°",
-            "yes_ask": 0.66,
-            "no_ask": 0.35,
+            "yes_ask": 0.54,
+            "no_ask": 0.47,
             "close_time": "2027-01-03T05:59:00Z",
             "lowest_no_ask": true
           },
@@ -1354,8 +231,8 @@
             "ticker": "KXHIGHCHI-27JAN02-B38.5",
             "title": "Will the maximum temperature be 38-39° on Jan 2, 2027?",
             "bracket": "38-39°",
-            "yes_ask": 0.09,
-            "no_ask": 0.92,
+            "yes_ask": 0.08,
+            "no_ask": 0.93,
             "close_time": "2027-01-03T05:59:00Z",
             "lowest_no_ask": false
           }
@@ -1377,8 +254,8 @@
             "ticker": "KXHIGHTDAL-27JAN02-T74",
             "title": "Will the maximum temperature be <74° on Jan 2, 2027?",
             "bracket": "Will the maximum temperature be <74° on Jan 2, 2027?",
-            "yes_ask": 0.15,
-            "no_ask": 0.88,
+            "yes_ask": 0.09,
+            "no_ask": 0.93,
             "close_time": "2027-01-03T05:59:00Z",
             "lowest_no_ask": false
           },
@@ -1404,8 +281,8 @@
             "ticker": "KXHIGHTDAL-27JAN02-B76.5",
             "title": "Will the maximum temperature be 76-77° on Jan 2, 2027?",
             "bracket": "76-77°",
-            "yes_ask": 0.32,
-            "no_ask": 0.7,
+            "yes_ask": 0.28,
+            "no_ask": 0.77,
             "close_time": "2027-01-03T05:59:00Z",
             "lowest_no_ask": false
           },
@@ -1413,8 +290,8 @@
             "ticker": "KXHIGHTDAL-27JAN02-B74.5",
             "title": "Will the maximum temperature be 74-75° on Jan 2, 2027?",
             "bracket": "74-75°",
-            "yes_ask": 0.54,
-            "no_ask": 0.47,
+            "yes_ask": 0.65,
+            "no_ask": 0.36,
             "close_time": "2027-01-03T05:59:00Z",
             "lowest_no_ask": true
           }
@@ -1445,8 +322,8 @@
             "ticker": "KXHIGHTHOU-27JAN02-B79.5",
             "title": "Will the maximum temperature be 79-80° on Jan 2, 2027?",
             "bracket": "79-80°",
-            "yes_ask": 0.03,
-            "no_ask": 0.98,
+            "yes_ask": 0.05,
+            "no_ask": 0.96,
             "close_time": "2027-01-03T05:59:00Z",
             "lowest_no_ask": false
           },
@@ -1454,8 +331,8 @@
             "ticker": "KXHIGHTHOU-27JAN02-B77.5",
             "title": "Will the maximum temperature be 77-78° on Jan 2, 2027?",
             "bracket": "77-78°",
-            "yes_ask": 0.76,
-            "no_ask": 0.26,
+            "yes_ask": 0.8,
+            "no_ask": 0.21,
             "close_time": "2027-01-03T05:59:00Z",
             "lowest_no_ask": true
           },
@@ -1463,8 +340,8 @@
             "ticker": "KXHIGHTHOU-27JAN02-B75.5",
             "title": "Will the maximum temperature be 75-76° on Jan 2, 2027?",
             "bracket": "75-76°",
-            "yes_ask": 0.23,
-            "no_ask": 0.79,
+            "yes_ask": 0.16,
+            "no_ask": 0.88,
             "close_time": "2027-01-03T05:59:00Z",
             "lowest_no_ask": false
           },
@@ -1522,8 +399,8 @@
             "ticker": "KXHIGHTLV-27JAN02-B55.5",
             "title": "Will the maximum temperature be 55-56° on Jan 2, 2027?",
             "bracket": "55-56°",
-            "yes_ask": 0.59,
-            "no_ask": 0.44,
+            "yes_ask": 0.58,
+            "no_ask": 0.43,
             "close_time": "2027-01-03T07:59:00Z",
             "lowest_no_ask": true
           },
@@ -1531,8 +408,8 @@
             "ticker": "KXHIGHTLV-27JAN02-B53.5",
             "title": "Will the maximum temperature be 53-54° on Jan 2, 2027?",
             "bracket": "53-54°",
-            "yes_ask": 0.27,
-            "no_ask": 0.74,
+            "yes_ask": 0.26,
+            "no_ask": 0.76,
             "close_time": "2027-01-03T07:59:00Z",
             "lowest_no_ask": false
           }
@@ -1554,8 +431,8 @@
             "ticker": "KXHIGHLAX-27JAN02-T62",
             "title": "Will the maximum temperature be <62° on Jan 2, 2027?",
             "bracket": "Will the maximum temperature be <62° on Jan 2, 2027?",
-            "yes_ask": 0.03,
-            "no_ask": 0.98,
+            "yes_ask": 0.13,
+            "no_ask": 0.88,
             "close_time": "2027-01-03T07:59:00Z",
             "lowest_no_ask": false
           },
@@ -1581,8 +458,8 @@
             "ticker": "KXHIGHLAX-27JAN02-B64.5",
             "title": "Will the maximum temperature be 64-65° on Jan 2, 2027?",
             "bracket": "64-65°",
-            "yes_ask": 0.27,
-            "no_ask": 0.76,
+            "yes_ask": 0.23,
+            "no_ask": 0.78,
             "close_time": "2027-01-03T07:59:00Z",
             "lowest_no_ask": false
           },
@@ -1590,8 +467,8 @@
             "ticker": "KXHIGHLAX-27JAN02-B62.5",
             "title": "Will the maximum temperature be 62-63° on Jan 2, 2027?",
             "bracket": "62-63°",
-            "yes_ask": 0.72,
-            "no_ask": 0.29,
+            "yes_ask": 0.66,
+            "no_ask": 0.35,
             "close_time": "2027-01-03T07:59:00Z",
             "lowest_no_ask": true
           }
@@ -1622,8 +499,8 @@
             "ticker": "KXHIGHMIA-27JAN02-B76.5",
             "title": "Will the maximum temperature be 76-77° on Jan 2, 2027?",
             "bracket": "76-77°",
-            "yes_ask": 0.12,
-            "no_ask": 0.91,
+            "yes_ask": 0.11,
+            "no_ask": 0.9,
             "close_time": "2027-01-03T04:59:00Z",
             "lowest_no_ask": false
           },
@@ -1631,8 +508,8 @@
             "ticker": "KXHIGHMIA-27JAN02-B74.5",
             "title": "Will the maximum temperature be 74-75° on Jan 2, 2027?",
             "bracket": "74-75°",
-            "yes_ask": 0.77,
-            "no_ask": 0.25,
+            "yes_ask": 0.79,
+            "no_ask": 0.22,
             "close_time": "2027-01-03T04:59:00Z",
             "lowest_no_ask": true
           },
@@ -1640,8 +517,8 @@
             "ticker": "KXHIGHMIA-27JAN02-B72.5",
             "title": "Will the maximum temperature be 72-73° on Jan 2, 2027?",
             "bracket": "72-73°",
-            "yes_ask": 0.12,
-            "no_ask": 0.89,
+            "yes_ask": 0.11,
+            "no_ask": 0.9,
             "close_time": "2027-01-03T04:59:00Z",
             "lowest_no_ask": false
           },
@@ -1672,7 +549,7 @@
             "ticker": "KXHIGHTMIN-27JAN02-T37",
             "title": "Will the maximum temperature be <37° on Jan 2, 2027?",
             "bracket": "Will the maximum temperature be <37° on Jan 2, 2027?",
-            "yes_ask": 0.86,
+            "yes_ask": 0.85,
             "no_ask": 0.16,
             "close_time": "2027-01-03T05:59:00Z",
             "lowest_no_ask": true
@@ -1709,7 +586,7 @@
             "title": "Will the maximum temperature be 37-38° on Jan 2, 2027?",
             "bracket": "37-38°",
             "yes_ask": 0.14,
-            "no_ask": 0.88,
+            "no_ask": 0.87,
             "close_time": "2027-01-03T05:59:00Z",
             "lowest_no_ask": false
           }
@@ -1731,8 +608,8 @@
             "ticker": "KXHIGHNY-27JAN02-T40",
             "title": "Will the maximum temperature be <40° on Jan 2, 2027?",
             "bracket": "Will the maximum temperature be <40° on Jan 2, 2027?",
-            "yes_ask": 0.02,
-            "no_ask": 0.99,
+            "yes_ask": 0.03,
+            "no_ask": 0.98,
             "close_time": "2027-01-03T04:59:00Z",
             "lowest_no_ask": false
           },
@@ -1740,8 +617,8 @@
             "ticker": "KXHIGHNY-27JAN02-B46.5",
             "title": "Will the maximum temperature be 46-47° on Jan 2, 2027?",
             "bracket": "46-47°",
-            "yes_ask": 0.01,
-            "no_ask": 1.0,
+            "yes_ask": 0.02,
+            "no_ask": 0.99,
             "close_time": "2027-01-03T04:59:00Z",
             "lowest_no_ask": false
           },
@@ -1758,8 +635,8 @@
             "ticker": "KXHIGHNY-27JAN02-B42.5",
             "title": "Will the maximum temperature be 42-43° on Jan 2, 2027?",
             "bracket": "42-43°",
-            "yes_ask": 0.66,
-            "no_ask": 0.35,
+            "yes_ask": 0.64,
+            "no_ask": 0.37,
             "close_time": "2027-01-03T04:59:00Z",
             "lowest_no_ask": true
           },
@@ -1767,8 +644,8 @@
             "ticker": "KXHIGHNY-27JAN02-B40.5",
             "title": "Will the maximum temperature be 40-41° on Jan 2, 2027?",
             "bracket": "40-41°",
-            "yes_ask": 0.3,
-            "no_ask": 0.71,
+            "yes_ask": 0.29,
+            "no_ask": 0.72,
             "close_time": "2027-01-03T04:59:00Z",
             "lowest_no_ask": false
           }
@@ -1808,8 +685,8 @@
             "ticker": "KXHIGHTNOLA-27JAN02-B74.5",
             "title": "Will the maximum temperature be 74-75° on Jan 2, 2027?",
             "bracket": "74-75°",
-            "yes_ask": 0.44,
-            "no_ask": 0.62,
+            "yes_ask": 0.43,
+            "no_ask": 0.63,
             "close_time": "2027-01-03T05:59:00Z",
             "lowest_no_ask": false
           },
@@ -1817,8 +694,8 @@
             "ticker": "KXHIGHTNOLA-27JAN02-B72.5",
             "title": "Will the maximum temperature be 72-73° on Jan 2, 2027?",
             "bracket": "72-73°",
-            "yes_ask": 0.49,
-            "no_ask": 0.53,
+            "yes_ask": 0.58,
+            "no_ask": 0.48,
             "close_time": "2027-01-03T05:59:00Z",
             "lowest_no_ask": true
           },
@@ -1826,7 +703,7 @@
             "ticker": "KXHIGHTNOLA-27JAN02-B70.5",
             "title": "Will the maximum temperature be 70-71° on Jan 2, 2027?",
             "bracket": "70-71°",
-            "yes_ask": 0.08,
+            "yes_ask": 0.07,
             "no_ask": 0.94,
             "close_time": "2027-01-03T05:59:00Z",
             "lowest_no_ask": false
@@ -1858,8 +735,8 @@
             "ticker": "KXHIGHTOKC-27JAN02-B70.5",
             "title": "Will the maximum temperature be 70-71° on Jan 2, 2027?",
             "bracket": "70-71°",
-            "yes_ask": 0.07,
-            "no_ask": 0.94,
+            "yes_ask": 0.16,
+            "no_ask": 0.89,
             "close_time": "2027-01-03T05:59:00Z",
             "lowest_no_ask": false
           },
@@ -1867,8 +744,8 @@
             "ticker": "KXHIGHTOKC-27JAN02-B68.5",
             "title": "Will the maximum temperature be 68-69° on Jan 2, 2027?",
             "bracket": "68-69°",
-            "yes_ask": 0.52,
-            "no_ask": 0.49,
+            "yes_ask": 0.49,
+            "no_ask": 0.56,
             "close_time": "2027-01-03T05:59:00Z",
             "lowest_no_ask": true
           },
@@ -1876,8 +753,8 @@
             "ticker": "KXHIGHTOKC-27JAN02-B66.5",
             "title": "Will the maximum temperature be 66-67° on Jan 2, 2027?",
             "bracket": "66-67°",
-            "yes_ask": 0.32,
-            "no_ask": 0.74,
+            "yes_ask": 0.33,
+            "no_ask": 0.69,
             "close_time": "2027-01-03T05:59:00Z",
             "lowest_no_ask": false
           },
@@ -1885,8 +762,8 @@
             "ticker": "KXHIGHTOKC-27JAN02-B64.5",
             "title": "Will the maximum temperature be 64-65° on Jan 2, 2027?",
             "bracket": "64-65°",
-            "yes_ask": 0.11,
-            "no_ask": 0.92,
+            "yes_ask": 0.08,
+            "no_ask": 0.94,
             "close_time": "2027-01-03T05:59:00Z",
             "lowest_no_ask": false
           }
@@ -1926,8 +803,8 @@
             "ticker": "KXHIGHPHIL-27JAN02-B45.5",
             "title": "Will the maximum temperature be 45-46° on Jan 2, 2027?",
             "bracket": "45-46°",
-            "yes_ask": 0.12,
-            "no_ask": 0.89,
+            "yes_ask": 0.1,
+            "no_ask": 0.91,
             "close_time": "2027-01-03T04:59:00Z",
             "lowest_no_ask": false
           },
@@ -1935,8 +812,8 @@
             "ticker": "KXHIGHPHIL-27JAN02-B43.5",
             "title": "Will the maximum temperature be 43-44° on Jan 2, 2027?",
             "bracket": "43-44°",
-            "yes_ask": 0.55,
-            "no_ask": 0.46,
+            "yes_ask": 0.59,
+            "no_ask": 0.42,
             "close_time": "2027-01-03T04:59:00Z",
             "lowest_no_ask": true
           },
@@ -1944,7 +821,7 @@
             "ticker": "KXHIGHPHIL-27JAN02-B41.5",
             "title": "Will the maximum temperature be 41-42° on Jan 2, 2027?",
             "bracket": "41-42°",
-            "yes_ask": 0.31,
+            "yes_ask": 0.33,
             "no_ask": 0.71,
             "close_time": "2027-01-03T04:59:00Z",
             "lowest_no_ask": false
@@ -1967,7 +844,7 @@
             "ticker": "KXHIGHTPHX-27JAN02-T62",
             "title": "Will the maximum temperature be <62° on Jan 2, 2027?",
             "bracket": "Will the maximum temperature be <62° on Jan 2, 2027?",
-            "yes_ask": 0.01,
+            "yes_ask": 0.08,
             "no_ask": 1.0,
             "close_time": "2027-01-03T06:59:00Z",
             "lowest_no_ask": false
@@ -1976,8 +853,8 @@
             "ticker": "KXHIGHTPHX-27JAN02-B68.5",
             "title": "Will the maximum temperature be 68-69° on Jan 2, 2027?",
             "bracket": "68-69°",
-            "yes_ask": 0.13,
-            "no_ask": 0.88,
+            "yes_ask": 0.29,
+            "no_ask": 0.72,
             "close_time": "2027-01-03T06:59:00Z",
             "lowest_no_ask": false
           },
@@ -1985,26 +862,26 @@
             "ticker": "KXHIGHTPHX-27JAN02-B66.5",
             "title": "Will the maximum temperature be 66-67° on Jan 2, 2027?",
             "bracket": "66-67°",
-            "yes_ask": 0.33,
-            "no_ask": 0.68,
+            "yes_ask": 0.38,
+            "no_ask": 0.67,
             "close_time": "2027-01-03T06:59:00Z",
-            "lowest_no_ask": false
+            "lowest_no_ask": true
           },
           {
             "ticker": "KXHIGHTPHX-27JAN02-B64.5",
             "title": "Will the maximum temperature be 64-65° on Jan 2, 2027?",
             "bracket": "64-65°",
-            "yes_ask": 0.46,
-            "no_ask": 0.55,
+            "yes_ask": 0.31,
+            "no_ask": 0.7,
             "close_time": "2027-01-03T06:59:00Z",
-            "lowest_no_ask": true
+            "lowest_no_ask": false
           },
           {
             "ticker": "KXHIGHTPHX-27JAN02-B62.5",
             "title": "Will the maximum temperature be 62-63° on Jan 2, 2027?",
             "bracket": "62-63°",
-            "yes_ask": 0.06,
-            "no_ask": 0.95,
+            "yes_ask": 0.08,
+            "no_ask": 0.96,
             "close_time": "2027-01-03T06:59:00Z",
             "lowest_no_ask": false
           }
@@ -2026,8 +903,8 @@
             "ticker": "KXHIGHTSATX-27JAN02-T74",
             "title": "Will the maximum temperature be <74° on Jan 2, 2027?",
             "bracket": "Will the maximum temperature be <74° on Jan 2, 2027?",
-            "yes_ask": 0.04,
-            "no_ask": 0.97,
+            "yes_ask": 0.01,
+            "no_ask": 1.0,
             "close_time": "2027-01-03T05:59:00Z",
             "lowest_no_ask": false
           },
@@ -2035,8 +912,8 @@
             "ticker": "KXHIGHTSATX-27JAN02-B80.5",
             "title": "Will the maximum temperature be 80-81° on Jan 2, 2027?",
             "bracket": "80-81°",
-            "yes_ask": 0.02,
-            "no_ask": 0.99,
+            "yes_ask": 0.06,
+            "no_ask": 0.95,
             "close_time": "2027-01-03T05:59:00Z",
             "lowest_no_ask": false
           },
@@ -2044,8 +921,8 @@
             "ticker": "KXHIGHTSATX-27JAN02-B78.5",
             "title": "Will the maximum temperature be 78-79° on Jan 2, 2027?",
             "bracket": "78-79°",
-            "yes_ask": 0.39,
-            "no_ask": 0.67,
+            "yes_ask": 0.45,
+            "no_ask": 0.61,
             "close_time": "2027-01-03T05:59:00Z",
             "lowest_no_ask": false
           },
@@ -2053,8 +930,8 @@
             "ticker": "KXHIGHTSATX-27JAN02-B76.5",
             "title": "Will the maximum temperature be 76-77° on Jan 2, 2027?",
             "bracket": "76-77°",
-            "yes_ask": 0.54,
-            "no_ask": 0.5,
+            "yes_ask": 0.56,
+            "no_ask": 0.52,
             "close_time": "2027-01-03T05:59:00Z",
             "lowest_no_ask": true
           },
@@ -2062,8 +939,8 @@
             "ticker": "KXHIGHTSATX-27JAN02-B74.5",
             "title": "Will the maximum temperature be 74-75° on Jan 2, 2027?",
             "bracket": "74-75°",
-            "yes_ask": 0.14,
-            "no_ask": 0.91,
+            "yes_ask": 0.05,
+            "no_ask": 0.96,
             "close_time": "2027-01-03T05:59:00Z",
             "lowest_no_ask": false
           }
@@ -2094,8 +971,8 @@
             "ticker": "KXHIGHTSFO-27JAN02-B60.5",
             "title": "Will the maximum temperature be 60-61° on Jan 2, 2027?",
             "bracket": "60-61°",
-            "yes_ask": 0.02,
-            "no_ask": 0.99,
+            "yes_ask": 0.01,
+            "no_ask": 1.0,
             "close_time": "2027-01-03T07:59:00Z",
             "lowest_no_ask": false
           },
@@ -2103,7 +980,7 @@
             "ticker": "KXHIGHTSFO-27JAN02-B58.5",
             "title": "Will the maximum temperature be 58-59° on Jan 2, 2027?",
             "bracket": "58-59°",
-            "yes_ask": 0.24,
+            "yes_ask": 0.2,
             "no_ask": 0.81,
             "close_time": "2027-01-03T07:59:00Z",
             "lowest_no_ask": false
@@ -2112,8 +989,8 @@
             "ticker": "KXHIGHTSFO-27JAN02-B56.5",
             "title": "Will the maximum temperature be 56-57° on Jan 2, 2027?",
             "bracket": "56-57°",
-            "yes_ask": 0.72,
-            "no_ask": 0.3,
+            "yes_ask": 0.77,
+            "no_ask": 0.24,
             "close_time": "2027-01-03T07:59:00Z",
             "lowest_no_ask": true
           },
@@ -2153,8 +1030,8 @@
             "ticker": "KXHIGHTSEA-27JAN02-B47.5",
             "title": "Will the maximum temperature be 47-48° on Jan 2, 2027?",
             "bracket": "47-48°",
-            "yes_ask": 0.12,
-            "no_ask": 0.93,
+            "yes_ask": 0.14,
+            "no_ask": 0.9,
             "close_time": "2027-01-03T07:59:00Z",
             "lowest_no_ask": false
           },
@@ -2162,8 +1039,8 @@
             "ticker": "KXHIGHTSEA-27JAN02-B45.5",
             "title": "Will the maximum temperature be 45-46° on Jan 2, 2027?",
             "bracket": "45-46°",
-            "yes_ask": 0.7,
-            "no_ask": 0.37,
+            "yes_ask": 0.6,
+            "no_ask": 0.44,
             "close_time": "2027-01-03T07:59:00Z",
             "lowest_no_ask": true
           },
@@ -2171,8 +1048,8 @@
             "ticker": "KXHIGHTSEA-27JAN02-B43.5",
             "title": "Will the maximum temperature be 43-44° on Jan 2, 2027?",
             "bracket": "43-44°",
-            "yes_ask": 0.26,
-            "no_ask": 0.79,
+            "yes_ask": 0.33,
+            "no_ask": 0.71,
             "close_time": "2027-01-03T07:59:00Z",
             "lowest_no_ask": false
           },
@@ -2204,7 +1081,7 @@
             "title": "Will the maximum temperature be <45° on Jan 2, 2027?",
             "bracket": "Will the maximum temperature be <45° on Jan 2, 2027?",
             "yes_ask": 0.19,
-            "no_ask": 0.85,
+            "no_ask": 0.83,
             "close_time": "2027-01-03T04:59:00Z",
             "lowest_no_ask": false
           },
@@ -2221,8 +1098,8 @@
             "ticker": "KXHIGHTDC-27JAN02-B49.5",
             "title": "Will the maximum temperature be 49-50° on Jan 2, 2027?",
             "bracket": "49-50°",
-            "yes_ask": 0.02,
-            "no_ask": 0.99,
+            "yes_ask": 0.01,
+            "no_ask": 1.0,
             "close_time": "2027-01-03T04:59:00Z",
             "lowest_no_ask": false
           },
@@ -2230,8 +1107,8 @@
             "ticker": "KXHIGHTDC-27JAN02-B47.5",
             "title": "Will the maximum temperature be 47-48° on Jan 2, 2027?",
             "bracket": "47-48°",
-            "yes_ask": 0.21,
-            "no_ask": 0.85,
+            "yes_ask": 0.16,
+            "no_ask": 0.87,
             "close_time": "2027-01-03T04:59:00Z",
             "lowest_no_ask": false
           },
@@ -2239,13 +1116,14 @@
             "ticker": "KXHIGHTDC-27JAN02-B45.5",
             "title": "Will the maximum temperature be 45-46° on Jan 2, 2027?",
             "bracket": "45-46°",
-            "yes_ask": 0.65,
-            "no_ask": 0.38,
+            "yes_ask": 0.72,
+            "no_ask": 0.29,
             "close_time": "2027-01-03T04:59:00Z",
             "lowest_no_ask": true
           }
         ]
       }
-    }
+    },
+    "on Jan 3, 2027": {}
   }
 }
